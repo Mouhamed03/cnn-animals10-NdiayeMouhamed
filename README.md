@@ -2,6 +2,8 @@
 
 Mouhamed Ndiaye · Master IA
 
+**Vidéo de présentation :** https://drive.google.com/file/d/1NkZLF8QlWc9_JHdeZgmngMQKjkVSe8CQ/view?usp=sharing
+
 ## Objectif
 Comparer un CNN entraîné de zéro (famille A) et un ResNet-18 préentraîné à base gelée (famille B)
 sur les 10 classes d'Animals-10 : convergence, performances par classe et coût d'entraînement.
