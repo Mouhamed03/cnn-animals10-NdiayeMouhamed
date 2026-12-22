@@ -1,0 +1,12 @@
+{
+  "dataset": "alessiocorrado99/animals10",
+  "version": 2,
+  "date_telechargement": "2026-12-22",
+  "seed": 42,
+  "images_total": 26179,
+  "images_exclues": 0,
+  "images_gardees": 26179,
+  "train": 18325,
+  "val": 3927,
+  "test": 3927
+}

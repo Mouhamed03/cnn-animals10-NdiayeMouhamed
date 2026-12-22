@@ -1,0 +1,6 @@
+position_test,fichier,réel,prédit,confiance
+206,cavallo/OIP-zTZOBQDSHImiSfPRFK7-awHaFj.jpeg,Cheval,Mouton,0.98
+1694,mucca/OIP-kzmcLMcvWDRa7myr16R6sAHaDf.jpeg,Vache,Mouton,0.98
+1906,gallina/OIP-aldRQ1brcSE9tb6EdxTqqgEgDY.jpeg,Poule,Chien,0.98
+2135,farfalla/OIP-P5oUhp9zDeAKs1smXhHRawHaFj.jpeg,Papillon,Araignée,0.98
+2479,gallina/OIP-dR9Iq8V5oJ9r5sN5a6i8XgHaE8.jpeg,Poule,Écureuil,0.97

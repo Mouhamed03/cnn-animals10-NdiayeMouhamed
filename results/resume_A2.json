@@ -1,0 +1,20 @@
+{
+  "Expérience": "A2",
+  "Famille": "A",
+  "Optimiseur": "Adam",
+  "lr": 0.0003,
+  "Momentum": null,
+  "Paramètres entraînables": 94986,
+  "Époques faites": 10,
+  "Meilleure époque": 10,
+  "F1 val": 0.408,
+  "Accuracy val": 0.5,
+  "F1 train (même époque)": 0.394,
+  "Durée (min)": 19.116,
+  "Époques max": 10,
+  "Patience": 3,
+  "Batch size": 32,
+  "Taille image": 224,
+  "Graine": 42,
+  "Matériel": "Tesla T4"
+}

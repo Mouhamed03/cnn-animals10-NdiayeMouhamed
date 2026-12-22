@@ -1,0 +1,11 @@
+,Chien,Cheval,Éléphant,Papillon,Poule,Chat,Vache,Mouton,Araignée,Écureuil
+Chien,707,2,1,1,0,11,4,3,1,0
+Cheval,9,360,2,0,0,1,12,8,1,0
+Éléphant,1,4,204,0,0,0,5,3,0,0
+Papillon,1,0,0,311,0,0,0,0,5,0
+Poule,6,1,0,1,452,2,0,1,0,2
+Chat,3,0,0,0,0,247,0,0,0,0
+Vache,1,9,1,0,1,0,263,5,0,0
+Mouton,4,4,1,0,2,1,12,249,0,0
+Araignée,3,0,0,8,0,1,0,0,710,1
+Écureuil,8,0,0,0,5,5,0,0,1,260

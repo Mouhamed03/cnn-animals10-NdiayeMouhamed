@@ -1,0 +1,11 @@
+data/
+*.zip
+*.pt
+*.pth
+checkpoints/
+runs/
+wandb/
+.ipynb_checkpoints/
+.env
+kaggle.json
+.DS_Store

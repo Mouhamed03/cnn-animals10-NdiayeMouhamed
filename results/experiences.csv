@@ -1,0 +1,5 @@
+Expérience,Famille,Optimiseur,lr,Momentum,Paramètres entraînables,Époques faites,Meilleure époque,F1 val,Accuracy val,F1 train (même époque),Durée (min),Époques max,Patience,Batch size,Taille image,Graine,Matériel
+A1,A,SGD,0.03,0.9,94986,7,4,0.414,0.493,0.343,13.477,10,3,32,224,42,Tesla T4
+A2,A,Adam,0.0003,,94986,10,10,0.408,0.5,0.394,19.116,10,3,32,224,42,Tesla T4
+B1,B,SGD,0.01,0.9,5130,6,3,0.958,0.963,0.927,10.832,10,3,32,224,42,Tesla T4
+B2,B,Adam,0.001,,5130,10,8,0.96,0.964,0.943,17.658,10,3,32,224,42,Tesla T4

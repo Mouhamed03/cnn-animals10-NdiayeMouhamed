@@ -1,0 +1,11 @@
+position_test,fichier,réel,prédit,confiance
+858,ragno/eb34b20a2dfc1c22d2524518b7444f92e37fe5d404b0144390f8c47ba7ebb0_640.jpg,Araignée,Papillon,0.92
+1796,gallina/OIP-fT7wuKC9nhr_wOUxTIPKIgHaGb.jpeg,Poule,Papillon,0.92
+2935,cavallo/OIP-q9dp2DVZybzog2hTNazPGQHaFS.jpeg,Cheval,Papillon,0.89
+1341,pecora/OIP-4B3CtGsyliAC9gKKEeAlMQHaFd.jpeg,Mouton,Poule,0.88
+3414,gallina/383.jpeg,Poule,Papillon,0.88
+446,farfalla/OIP-9yM2VXaq5LgoBElWGH7fMgHaGK.jpeg,Papillon,Araignée,0.85
+846,ragno/OIP-W85a_r5Ia7zmC1aMJ0I-_QAAAA.jpeg,Araignée,Papillon,0.84
+310,pecora/ea37b5092ff6013ed1584d05fb1d4e9fe777ead218ac104497f5c978a6ebb3bf_640.jpg,Mouton,Araignée,0.83
+421,ragno/OIP-bU93QHaV3O-Wejr1kFgPCAHaFj.jpeg,Araignée,Poule,0.83
+2093,scoiattolo/OIP-b2A9sVnGNaSdj0ZxHeU8-wHaE8.jpeg,Écureuil,Araignée,0.81

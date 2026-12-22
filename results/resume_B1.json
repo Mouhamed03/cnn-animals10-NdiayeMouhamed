@@ -1,0 +1,20 @@
+{
+  "Expérience": "B1",
+  "Famille": "B",
+  "Optimiseur": "SGD",
+  "lr": 0.01,
+  "Momentum": 0.9,
+  "Paramètres entraînables": 5130,
+  "Époques faites": 6,
+  "Meilleure époque": 3,
+  "F1 val": 0.958,
+  "Accuracy val": 0.963,
+  "F1 train (même époque)": 0.927,
+  "Durée (min)": 10.832,
+  "Époques max": 10,
+  "Patience": 3,
+  "Batch size": 32,
+  "Taille image": 224,
+  "Graine": 42,
+  "Matériel": "Tesla T4"
+}
